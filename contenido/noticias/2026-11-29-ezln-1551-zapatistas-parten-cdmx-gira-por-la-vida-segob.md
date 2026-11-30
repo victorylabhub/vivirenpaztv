@@ -2,7 +2,7 @@
 titulo: "Parten 1,551 zapatistas de San Cristóbal hacia la CDMX; Segob garantiza su libre tránsito"
 fecha: 2026-11-29T06:06:00-06:00
 tema: nacional
-resumen: "Integrantes del EZLN salieron el 28 de noviembre de San Cristóbal de Las Casas en 35 autobuses para reunirse en la capital con familias buscadoras; la Segob aseguró que se respetarán sus libertades."
+resumen: "Integrantes del EZLN preparaban su salida el 28 de noviembre de San Cristóbal de Las Casas en 35 autobuses para reunirse en la capital con familias buscadoras; la Segob aseguró que se respetarán sus libertades."
 fuentes:
   - "El Heraldo de Chiapas | https://oem.com.mx/elheraldodechiapas/local/ezln-lanza-ultimatum-al-gobierno-y-advierte-posibles-acciones-desde-la-cdmx-33358215"
   - "El Universal | https://www.eluniversal.com.mx/nacion/segob-garantiza-libre-transito-a-delegacion-del-ezln-en-cdmx-caravana-se-reunira-con-buscadoras/"
@@ -11,11 +11,12 @@ imagen: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Catedral_de_Sa
 imagen_credito: "GameOfLight (CC BY-SA 3.0)"
 imagen_fuente: "https://commons.wikimedia.org/wiki/File:Catedral_de_San_Crist%C3%B3bal_de_las_Casas_1.jpg"
 imagen_alt: "Fachada de la catedral de San Cristóbal de Las Casas, Chiapas"
+correccion: "Se corrigió la fecha de salida: la partida prevista para el 28 de noviembre se pospuso por falta de autobuses y la caravana salió la noche del 29 de noviembre, según Proceso, El Financiero y El Sol de México."
 autor: "Redacción Vivir en Paz"
 ia: si
 ---
 
-Un contingente de 1,551 integrantes del Ejército Zapatista de Liberación Nacional (EZLN) partió el sábado 28 de noviembre de San Cristóbal de Las Casas, Chiapas, rumbo a la Ciudad de México a bordo de 35 autobuses, informó El Heraldo de Chiapas. En la capital realizará la llamada Gira por la Vida, que incluye encuentros con colectivos y familias de personas desaparecidas y actividades relacionadas con el 33 aniversario de su levantamiento armado. Con el grupo viajan 25 niñas y niños acompañados de sus padres.
+Un contingente de 1,551 integrantes del Ejército Zapatista de Liberación Nacional (EZLN) se preparaba para partir el sábado 28 de noviembre de San Cristóbal de Las Casas, Chiapas, rumbo a la Ciudad de México a bordo de 35 autobuses, informó El Heraldo de Chiapas. En la capital realizará la llamada Gira por la Vida, que incluye encuentros con colectivos y familias de personas desaparecidas y actividades relacionadas con el 33 aniversario de su levantamiento armado. Con el grupo viajan 25 niñas y niños acompañados de sus padres.
 
 El Sol de México informó que la delegación tiene previsto llegar a la capital el 2 de diciembre.
 
