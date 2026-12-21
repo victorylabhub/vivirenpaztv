@@ -1,5 +1,5 @@
 ---
-titulo: "Jitomate y tomate verde suben casi 78 % en un año; la inflación golpea más a los más pobres"
+titulo: "Jitomate y tomate verde suben casi 78 % en un año; inflación pega más a hogares de 1 a 3 salarios"
 fecha: 2026-12-21T06:33:00-06:00
 tema: economia
 resumen: "Según el Inegi, en noviembre el jitomate subió 77.9 % anual y el tomate verde 78.95 %; los hogares con ingresos de uno a tres salarios mínimos enfrentaron una inflación de 3.98 %, mayor que la general."
